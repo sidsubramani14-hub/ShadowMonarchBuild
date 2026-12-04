@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voidsent Client</title>
+  <script type="text/javascript" src="https://jsdelivr.net"></script>
+  <script type="text/javascript">
+    window.addEventListener("load", function() {
+      window.eaglercraftXOpts = {
+        container: "game_frame",
+        assetsURI: "https://jsdelivr.net",
+        wasmURI: "https://jsdelivr.net",
+        servers: [
+          { addr: "wss://://voidsent.com", name: "Voidsent" }
+        ]
+      };
+      main();
+    });
+  </script>
+</head>
+<body style="margin:0px;width:100vw;height:100vh;overflow:hidden;" id="game_frame">
+</body>
+</html>
